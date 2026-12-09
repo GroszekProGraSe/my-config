@@ -1,0 +1,15 @@
+{
+    "softwrap": true,
+    "wordwrap": true,
+    "clipboard": "external",
+    "ruler": true,
+    "cursorline": true,
+    "truecolor": "auto",
+    "colorscheme": "catppuccin-macchiato",
+    "autoclose": true,
+    "tabsize": 4,
+    "tabstospaces": true,
+    "mkparents": true,
+    "linter": true,
+    "ftoptions": true
+}
